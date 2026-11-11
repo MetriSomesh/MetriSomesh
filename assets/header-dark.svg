@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-label="Somesh Metri">
+  <title>Somesh Metri</title>
+  <defs>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00D09C" stop-opacity="0.09"/>
+      <stop offset="0.6" stop-color="#00D09C" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#00D09C" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#00D09C" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.35" stop-color="#ffffff" stop-opacity="1"/>
+    </linearGradient>
+    <mask id="fadeMask">
+      <rect width="1280" height="300" fill="url(#fade)"/>
+    </mask>
+  </defs>
+
+  <rect width="1280" height="300" fill="#0A0E12"/>
+  <rect width="1280" height="300" fill="url(#glow)"/>
+
+  <g mask="url(#fadeMask)" stroke="#9FB6C6" stroke-opacity="0.085" stroke-width="1">
+    <path d="M660 0V300M720 0V300M780 0V300M840 0V300M900 0V300M960 0V300M1020 0V300M1080 0V300M1140 0V300M1200 0V300M1260 0V300"/>
+    <path d="M600 60H1280M600 120H1280M600 180H1280M600 240H1280"/>
+    <path d="M600 0H1280" stroke-opacity="0.05"/>
+  </g>
+
+  <path d="M700 214 L745 206 L790 212 L835 184 L880 192 L925 158 L970 168 L1015 132 L1060 140 L1105 108 L1150 116 L1195 86 L1250 78 L1250 268 L700 268 Z" fill="url(#area)"/>
+  <path d="M700 214 L745 206 L790 212 L835 184 L880 192 L925 158 L970 168 L1015 132 L1060 140 L1105 108 L1150 116 L1195 86 L1250 78" fill="none" stroke="#00D09C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="1250" cy="78" r="9" fill="#00D09C" fill-opacity="0.16"/>
+  <circle cx="1250" cy="78" r="3.5" fill="#00D09C"/>
+
+  <g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+    <text x="80" y="104" font-size="12" font-weight="600" letter-spacing="2.5" fill="#3FC39C">@metrisomesh</text>
+    <text x="80" y="164" font-size="60" font-weight="700" letter-spacing="-1.5" fill="#EDF2F7">Somesh Metri</text>
+    <text x="80" y="203" font-size="18" fill="#93A4B2">Kotlin and TypeScript. Offline-first apps and market tooling.</text>
+    <text x="80" y="250" font-size="13" fill="#6E8291">India &#183; currently shipping PaperFolio and keezy</text>
+  </g>
+</svg>
