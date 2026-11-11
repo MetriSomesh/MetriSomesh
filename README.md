@@ -29,9 +29,9 @@ That tends to land in three places: trading tools I trust with my own money, app
 
 ## Right now
 
-PaperFolio 1.0.1 shipped this week. The crash wasn't in my code: Compose 1.6.7 and lifecycle 2.8.0 disagree about `LocalLifecycleOwner`, so lifecycle is pinned to 2.7.0 until the BOM catches up.
+PaperFolio 1.0.1 was mostly debugging. The crash wasn't in the app code: Compose 1.6.7 and lifecycle 2.8.0 disagree about `LocalLifecycleOwner`, so lifecycle is pinned to 2.7.0 until the Compose BOM catches up.
 
-Keezy gets the rest of my time. The hard part there is making an offline merge boring enough that nobody has to think about it.
+Keezy is the project I keep coming back to. The hard part is making an offline merge boring enough that nobody has to think about it.
 
 ## Toolbox
 

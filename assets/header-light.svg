@@ -16,6 +16,13 @@
     <mask id="fadeMask">
       <rect width="1280" height="300" fill="url(#fade)"/>
     </mask>
+    <linearGradient id="chartFade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.22" stop-color="#ffffff" stop-opacity="1"/>
+    </linearGradient>
+    <mask id="chartMask">
+      <rect x="680" y="0" width="600" height="300" fill="url(#chartFade)"/>
+    </mask>
   </defs>
 
   <rect width="1280" height="300" fill="#FCFDFE"/>
@@ -27,10 +34,12 @@
     <path d="M600 0H1280" stroke-opacity="0.04"/>
   </g>
 
-  <path d="M700 214 L745 206 L790 212 L835 184 L880 192 L925 158 L970 168 L1015 132 L1060 140 L1105 108 L1150 116 L1195 86 L1250 78 L1250 268 L700 268 Z" fill="url(#area)"/>
-  <path d="M700 214 L745 206 L790 212 L835 184 L880 192 L925 158 L970 168 L1015 132 L1060 140 L1105 108 L1150 116 L1195 86 L1250 78" fill="none" stroke="#0B8A63" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="1250" cy="78" r="9" fill="#0B8A63" fill-opacity="0.14"/>
-  <circle cx="1250" cy="78" r="3.5" fill="#0B8A63"/>
+  <g mask="url(#chartMask)">
+    <path d="M700 214 L745 206 L790 212 L835 184 L880 192 L925 158 L970 168 L1015 132 L1060 140 L1105 108 L1150 116 L1195 86 L1250 78 L1250 268 L700 268 Z" fill="url(#area)"/>
+    <path d="M700 214 L745 206 L790 212 L835 184 L880 192 L925 158 L970 168 L1015 132 L1060 140 L1105 108 L1150 116 L1195 86 L1250 78" fill="none" stroke="#0B8A63" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="1250" cy="78" r="9" fill="#0B8A63" fill-opacity="0.14"/>
+    <circle cx="1250" cy="78" r="3.5" fill="#0B8A63"/>
+  </g>
 
   <g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
     <text x="80" y="104" font-size="12" font-weight="600" letter-spacing="2.5" fill="#0B8A63">@metrisomesh</text>
