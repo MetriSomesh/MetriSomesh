@@ -44,7 +44,7 @@
   <g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
     <text x="80" y="104" font-size="12" font-weight="600" letter-spacing="2.5" fill="#0B8A63">@metrisomesh</text>
     <text x="80" y="164" font-size="60" font-weight="700" letter-spacing="-1.5" fill="#0E1720">Somesh Metri</text>
-    <text x="80" y="203" font-size="18" fill="#5B6B77">Kotlin and TypeScript. Offline-first apps and market tooling.</text>
-    <text x="80" y="250" font-size="13" fill="#7A8A96">India &#183; currently shipping PaperFolio and keezy</text>
+    <text x="80" y="203" font-size="18" fill="#5B6B77">AI systems that show their work, offline-first apps and market tooling.</text>
+    <text x="80" y="250" font-size="13" fill="#7A8A96">India &#183; currently building auditable document AI</text>
   </g>
 </svg>
