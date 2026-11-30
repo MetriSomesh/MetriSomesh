@@ -1,10 +1,10 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
-  <img src="assets/header-light.svg" alt="Somesh Metri — AI systems that show their work, offline-first apps and market tooling" width="100%">
+  <img src="assets/header-light.svg" alt="Somesh Metri. AI systems that show their work, offline-first apps and market tooling" width="100%">
 </picture>
 
-I build systems that show their work. The hard part of applied AI isn't the demo — it's producing a number you can defend when the model is unsure, the scan is blurry, or the source document is simply wrong.
+I build systems that show their work. The hard part of applied AI isn't the demo. It is producing a number you can defend when the model is unsure, the scan is blurry, or the source document is simply wrong.
 
 That lands in three places: document AI where an unreadable field stays `null` instead of being invented, software that has to keep working when the network doesn't, and trading tools I trust with my own money.
 
@@ -12,7 +12,7 @@ That lands in three places: document AI where an unreadable field stays `null` i
 
 | Project | What it is |
 | :-- | :-- |
-| **[invoice-ocr-rag-mvp](https://github.com/MetriSomesh/invoice-ocr-rag-mvp)** | Scanned-invoice extraction you can audit. Verifies the document's own arithmetic, runs 11 compliance checks (GSTIN validation, CGST+SGST vs IGST, HSN), shows per-line OCR confidence, and leaves unreadable fields `null` rather than guessing. Answers questions with citations, or falls back to quoted source lines when there's no LLM key. Measured on 12 real receipts — see below. `FastAPI · LangChain · Chroma · RapidOCR` |
+| **[invoice-ocr-rag-mvp](https://github.com/MetriSomesh/invoice-ocr-rag-mvp)** | Scanned-invoice extraction you can audit. Verifies the document's own arithmetic, runs 11 compliance checks (GSTIN validation, CGST+SGST vs IGST, HSN), shows per-line OCR confidence, and leaves unreadable fields `null` rather than guessing. Answers questions with citations, or falls back to quoted source lines when there's no LLM key. Measured on 12 real receipts, see below. `FastAPI · LangChain · Chroma · RapidOCR` |
 | **[PaperFolio](https://github.com/MetriSomesh/PaperFolio)** | Paper trading for NSE and BSE that survives a bad connection. 8,100 instruments ship inside the APK, Yahoo fills in live quotes when there is signal, and a daily snapshot keeps the P&amp;L honest. `Kotlin · Compose · Room · WorkManager` |
 | **[keezy](https://github.com/MetriSomesh/keezy)** | A password manager with no server to breach. Rust core inside a Tauri v2 shell, Argon2id for the master key, AES-256-GCM for the vault, CRDT history so two offline devices can merge without a coordinator. Rotation is enforced, not suggested. `Rust · TypeScript` |
 | **[commute-plus](https://github.com/MetriSomesh/commute-plus)** | Multi-modal trip planning for Bangalore, built on the real BMTC and Namma Metro GTFS feeds. Routes are computed locally by OpenTripPlanner 2, so there is no paid routing API in the loop. `Kotlin · Ktor · MapLibre` |
@@ -34,18 +34,18 @@ Invoice extraction is a field where everyone reports a number and nobody shows t
 | Vendor | 7 / 12 | 58% |
 | Line items | 18 / 35 | 51% |
 
-A field only counts when the receipt actually printed it, so `11/11` means eleven receipts carried a TIN and all eleven were read. The vendor and line-item numbers are low because single-item till receipts have no vendor block and no line-item table — exactly the cases where guessing would look better and be wrong. Only 2 of 12 reach auto-approved; the rest are held for review on purpose. The two remaining field misses are OCR misreads in the source text itself, not extraction bugs.
+A field only counts when the receipt actually printed it, so `11/11` means eleven receipts carried a TIN and all eleven were read. The vendor and line-item numbers are low because single-item till receipts have no vendor block and no line-item table. Those are exactly the cases where guessing would look better and be wrong. Only 2 of 12 reach auto-approved; the rest are held for review on purpose. The two remaining field misses are OCR misreads in the source text itself, not extraction bugs.
 
 `118 tests pass, 1 skipped.` There's a [demo GIF and screenshots in the repo](https://github.com/MetriSomesh/invoice-ocr-rag-mvp).
 
 ## Also built
 
-- **[Ad-Guardian](https://github.com/MetriSomesh/Ad-Guardian)** — Kotlin accessibility service that quietly interrupts impulse checkouts and sponsored listings, written for older users who don't spot dark patterns.
-- **[Aura-Vault](https://github.com/MetriSomesh/Aura-Vault)** — bullion portfolio tracker for people who own gold in grams, not tickers. Expo and React Native.
-- **[YT-Layer](https://github.com/MetriSomesh/YT-Layer)** — Next.js and Prisma workspace where a YouTuber hands a cut to an editor without a spreadsheet in the middle.
-- **[tailrd](https://github.com/MetriSomesh/tailrd)** — Next.js and FastAPI app that rewrites a résumé against one specific job description instead of spraying it everywhere.
-- **[AutoTradeBot](https://github.com/MetriSomesh/AutoTradeBot)** — rule-based execution with an AI layer on top. It can take the trade while I'm asleep, within rules I wrote.
-- **[Twitter_ML_Model](https://github.com/MetriSomesh/Twitter_ML_Model)** — an older experiment in generating tweets in my own voice. Kept for the learning, not the output.
+- **[Ad-Guardian](https://github.com/MetriSomesh/Ad-Guardian)**: Kotlin accessibility service that quietly interrupts impulse checkouts and sponsored listings, written for older users who don't spot dark patterns.
+- **[Aura-Vault](https://github.com/MetriSomesh/Aura-Vault)**: bullion portfolio tracker for people who own gold in grams, not tickers. Expo and React Native.
+- **[YT-Layer](https://github.com/MetriSomesh/YT-Layer)**: Next.js and Prisma workspace where a YouTuber hands a cut to an editor without a spreadsheet in the middle.
+- **[tailrd](https://github.com/MetriSomesh/tailrd)**: Next.js and FastAPI app that rewrites a résumé against one specific job description instead of spraying it everywhere.
+- **[AutoTradeBot](https://github.com/MetriSomesh/AutoTradeBot)**: rule-based execution with an AI layer on top. It can take the trade while I'm asleep, within rules I wrote.
+- **[Twitter_ML_Model](https://github.com/MetriSomesh/Twitter_ML_Model)**: an older experiment in generating tweets in my own voice. Kept for the learning, not the output.
 
 ## Right now
 
